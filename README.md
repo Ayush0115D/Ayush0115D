@@ -4,9 +4,8 @@
 
 ## 🚀 About Me
 
-I'm a B.Tech student in Electronics and Communication Engineering, but my true passion lies in coding and building creative web projects. I love turning ideas into reality through code and constantly learning new technologies to sharpen my skills. 
-
-I’m Passionate about Cloud and DevOps, and I enjoy exploring infrastructure, deployment pipelines, automation, and scalable systems to understand how real-world applications run in production.
+- 💻 Software Engineer passionate about building full-stack applications, REST APIs, AI-powered solutions and scalable architectures that turn ideas into real-world products.
+- ☁️ AWS Certified Cloud Practitioner with a keen interest in Cloud Computing and DevOps. Exploring modern deployment practices, CI/CD pipelines, and scalable cloud infrastructure to build reliable, production-ready systems.
 
 ---
 
@@ -74,6 +73,26 @@ I’m Passionate about Cloud and DevOps, and I enjoy exploring infrastructure, d
 - [DSA Questions](https://github.com/Ayush0115D/DSA-QUESTIONS) — A curated collection of Java programming questions.
 
 ---
+
+## 📊 GitHub Stats
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>🔥 Contribution Streak</b>
+      <br/><br/>
+      <img src="https://streak-stats.demolab.com?user=Ayush0115D&theme=tokyonight&hide_border=true&hide_current_streak=true&border_radius=10" width="320" alt="Contribution Streak"/>
+    </td>
+    <td align="center">
+      <b>🏆 2025 Contributions</b>
+      <br/><br/>
+      <a href="https://github.com/Ayush0115D">
+        <img src="https://github-contribution-growth-graph.qkitzero.xyz/graph/contributions?user=Ayush0115D&from=2025-01-01&to=2025-12-31&size=small" width="320" alt="2025 GitHub Contributions"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ## 📫 Connect with Me
 
